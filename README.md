@@ -1,4 +1,3 @@
-
 # PDF Mnemonic Encryption Tool
 
 Encrypt and decrypt PDF files with AES-256-GCM and a human-readable 24-word BIP39 mnemonic.
@@ -133,5 +132,4 @@ For larger changes, please open an issue first to discuss your ideas.
 
 ## License
 
-License information was not found in this repository.
-```
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
