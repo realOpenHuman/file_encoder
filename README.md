@@ -1,4 +1,4 @@
-```markdown
+
 # PDF Mnemonic Encryption Tool
 
 Encrypt and decrypt PDF files with AES-256-GCM and a human-readable 24-word BIP39 mnemonic.
